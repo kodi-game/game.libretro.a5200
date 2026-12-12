@@ -8,7 +8,7 @@ Originally developed for the GCW Zero, this core runs fast on low-powered hardwa
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
