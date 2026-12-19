@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.a5200\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2023-03-25 01:06i\n"
-"PO-Revision-Date: 2026-12-15 10:26+0000\n"
+"PO-Revision-Date: 2026-12-19 10:15+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-a5200/es_es/>\n"
 "Language: es_es\n"
@@ -343,7 +343,7 @@ msgstr "Ajusta el rango efectivo del joystick analógico emulado cuando se usa l
 
 msgctxt "#30080"
 msgid "Configure movement speed response when tilting the gamepad's analog stick. 'Linear': Speed is directly proportional to stick displacement. 'Quadratic': Speed increases quadratically with stick displacement, enabling greater precision when making small movements without sacrificing maximum speed at full range."
-msgstr "Configura la velocidad de respuesta de movimiento cuando se inclina la palanca izquierda. 'Lineal0: La velocidad es directamente proporcional al movimiento de la palanca. 'Cuadrática': la velocidad aumenta de forma cuadrática con el desplazamiento del joystick, lo que permite una mayor precisión al realizar movimientos pequeños sin sacrificar la velocidad máxima al alcanzar el recorrido completo."
+msgstr "Configura la respuesta de la velocidad de movimiento al inclinar el stick analógico del mando. 'Lineal': la velocidad es directamente proporcional al desplazamiento del stick. 'Cuadrática': la velocidad aumenta de forma cuadrática con el desplazamiento del stick, lo que permite más precisión en los movimientos pequeños sin sacrificar la velocidad máxima en el recorrido completo."
 
 msgctxt "#30081"
 msgid "Linear"
